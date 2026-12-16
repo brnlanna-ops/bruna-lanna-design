@@ -421,3 +421,10 @@ footer{border-top:1px solid rgba(198,161,91,.35)}
 .brandtxt em{font-size:1.2rem}
 }
 .hero .floattag.tag1,.hero .floattag.tag2,.hero .floattag.tag3{margin:0}
+
+/* Correção 16/12/2026: botão de WhatsApp nunca sobre o logo no início */
+.header .brand{flex:none;position:relative;z-index:2}
+.header .nav a.btn{position:static;margin-left:.4rem;flex:none}
+.hero .btnrow{position:static;clear:both;margin-top:1.8rem}
+.hero .btnrow .btn{position:static}
+@media(max-width:560px){.hero .btnrow{margin-top:1.6rem}}
