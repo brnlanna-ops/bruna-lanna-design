@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brnlanna-ops.github.io/bruna-lanna-design/sitemap.xml
