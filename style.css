@@ -96,7 +96,7 @@ p{max-width:68ch}
 .eyebrow{color:var(--preto);font-size:.78rem;display:flex;align-items:center;gap:.6rem}
 .eyebrow::before{content:"";width:26px;height:4px;background:var(--rosa);border-radius:99px;flex:none}
 .eyebrow.light{color:var(--rosa)}
-.outline{color:var(--preto);-webkit-text-stroke:0;background:linear-gradient(transparent 58%,var(--rosa-suave) 58%)}
+.outline{color:var(--creme);-webkit-text-stroke:0;background:linear-gradient(transparent 58%,var(--rosa) 58%)}
 .textlink{color:var(--preto);text-decoration:underline;text-decoration-color:var(--rosa);text-decoration-thickness:3px;text-underline-offset:3px}
 .textlink:hover{text-decoration-color:var(--rosa)}
 .brandtxt small{color:var(--preto)}
