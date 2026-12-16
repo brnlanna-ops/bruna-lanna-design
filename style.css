@@ -388,3 +388,36 @@ footer{border-top:1px solid rgba(198,161,91,.35)}
 .journeyphotos>img.journeyoverlap{position:absolute;left:-3rem;bottom:-3rem;z-index:2}
 .hero .herophoto .herocaption{bottom:4.6rem}
 @media(max-width:760px){.journeyphotos>img.journeyoverlap{left:-.6rem}.hero .herophoto .herocaption{bottom:4.2rem}}
+
+/* ===== Correção hero responsiva (16/12/2026): rosto inteiro, sem layout de PC espremido ===== */
+.hero{overflow:hidden}
+.herogrid{min-height:0;grid-template-columns:1.02fr .98fr;gap:clamp(2rem,4vw,3.5rem);align-items:center;padding:clamp(3rem,6vw,4.5rem) 0}
+.herogrid>div:first-child{padding:0}
+.hero .herophoto{display:flex;flex-wrap:wrap;align-items:center;column-gap:.6rem;row-gap:.9rem;width:min(520px,100%);justify-self:end;margin:0;min-height:0;position:relative}
+.hero .herophoto>img{order:1;flex:1 1 100%;width:100%;height:clamp(540px,72svh,660px);min-height:0;object-fit:cover;object-position:58% 10%;border:1px solid rgba(198,161,91,.55);border-radius:260px 260px 24px 24px;box-shadow:0 30px 60px rgba(0,0,0,.45);position:relative;z-index:1}
+.hero .herophoto::after{display:none}
+.hero .heroring{display:block;position:absolute;z-index:0;top:-26px;right:-14px;width:128px;height:128px;border:2px dashed var(--dourado);border-radius:50%;opacity:.7;pointer-events:none}
+.hero .herocaption{order:2;position:static;flex:1 1 100%;background:transparent;border-left:2px solid var(--dourado);border-radius:0;padding:.15rem 0 .15rem .9rem;margin:0}
+.hero .floattag{order:3;position:static;margin:0;white-space:nowrap;font-size:.84rem;padding:.45rem .85rem}
+.hero .floattag.tag1,.hero .floattag.tag2,.hero .floattag.tag3{left:auto;right:auto;top:auto;bottom:auto}
+.hero .floattag.tag2{background:var(--rosa);color:var(--creme);border-color:var(--rosa)}
+@media(max-width:900px){
+.menu-btn{display:block}
+.navwrap{position:relative}
+.nav{display:none;position:absolute;top:calc(100% + .7rem);left:0;right:0;background:var(--preto);flex-direction:column;align-items:flex-start;padding:1.2rem 1.1rem;border:1px solid rgba(198,161,91,.35);border-radius:16px;gap:1rem;box-shadow:0 24px 48px rgba(0,0,0,.45);z-index:60}
+.nav.open{display:flex}
+.herogrid{display:flex;flex-direction:column;align-items:stretch;gap:2.6rem;padding:2.8rem 0 3.6rem}
+.herogrid>div:first-child{padding:0}
+.hero .herophoto{order:2;width:min(520px,100%);margin-inline:auto;justify-self:auto}
+.hero .herophoto>img{height:clamp(460px,118vw,580px);object-position:58% 8%}
+.hero .heroring{width:104px;height:104px;top:-20px;right:2px}
+.split{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+.hero h1{font-size:2.5rem}
+.hero .lead{font-size:1.02rem}
+.hero .btnrow .btn{flex:1 1 100%}
+.hero .floattag{font-size:.8rem;padding:.42rem .72rem}
+.brandtxt em{font-size:1.2rem}
+}
+.hero .floattag.tag1,.hero .floattag.tag2,.hero .floattag.tag3{margin:0}
